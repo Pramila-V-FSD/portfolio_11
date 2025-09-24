@@ -17,7 +17,7 @@ const siteConfig = {
       title: "Full Stack Development (MERN) — GUVI (IIT-M Research Park)",
       issuer: "GUVI - IITM",
       year: "2024",
-      image: "/src/assets/Guvi-certificate.jpg",
+      image: "/certs/Guvi-certificate.jpg",
       verifyUrl: "#",
     },
    
